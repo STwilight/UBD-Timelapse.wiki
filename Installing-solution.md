@@ -5,14 +5,15 @@ Linux part of the solution is responsible for downloading and converting video f
 Updating packages
 Installing wget
 Installing video processing software
+Installing cron
 Installing git
 Fetching sources
 Manual script executing
-Setting up crontab
+Setting up cron scheduler
 
 #### Updating packages
 For fetching info about last packages versions use command ```sudo apt-get update```.  
-After that you'll need to run ```sudo apt-get upgrade -y command``` for updating already installed packages.  
+After that you'll need to run ```sudo apt-get upgrade -y``` command for updating already installed packages.  
 
 #### Installing wget
 For video files downloading we need *wget* software package.  
@@ -29,6 +30,10 @@ For this you will need after project sources fetching replace `ffmpeg` binary fi
 
 For installing *Libav* (if package is available for your system), you must run ```sudo apt-get install libav-tools -y```.  
 If *Libav* package is not available, you must build it from *sources* by yourself.  
+
+#### Installing cron
+For scheduling tasks we can need in cron tool.  
+To install it simply run command ```sudo apt-get install cron -y```.  
 
 #### Installing git
 For fetching project sources we need *git* to be installed.  
@@ -51,4 +56,7 @@ So **full launch string** can be look like this (fetching file using *http* link
 **Short version of this string** can be like (fetching file using *https* link, *ffmpeg* encoder using by default):  
 ```sudo /home/ubdm/linux/process_video.sh https://<path to video file>/<file name>.mp4```.  
 
-#### Setting up crontab
+#### Setting up cron scheduler
+Cron tasks can be set as for *current user*, as for *root user* or *any other*, which you will choose.  
+Please note, that there listed only common commands for basic understanding.  
+For more information please refer to crontab manual (by using ```man crontab``` command).  
