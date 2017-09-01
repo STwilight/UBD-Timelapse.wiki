@@ -72,4 +72,25 @@ Cron tasks can be set as for *current user*, as for *root user* or *any other*, 
 Please note, that there listed only common commands for basic understanding.  
 For more information please refer to crontab manual (by using ```man crontab``` command).  
 
+**Please note**, if you need to add sheduled tasks for *root* user (executing script as *super user*), you must add `sudo` before each command, listed there.  
+
+For adding task to crontab we must execute following command: `crontab -e`.  
+After that we will got into crontab document. Go to the end and add script launch line in format like this:  
+```
+MAILTO=""
+*/10 08-18 * * * /home/ubdm/linux/process_video.sh http://<path to video file>/<file name>.mp4 > /dev/null 2>&1
+```
+After that save file by hitting key combination `Ctrl+X`, confirm this action by entering `y` letter and hitting `Enter` key.  
+Now we can view our crontab file by `crontab -l` command.  
+If we need to disable this task, we need to comment task line by adding before it *octothorpe* symbol (`#`).  
+If we want to remove whole crontab file (**double check that you know what you're doing!**), we must use `crontab -r` command.
+
+**Short explanation.** In the above example listed options mean:  
+* `MAILTO=""` – sets empty E-mail address;
+* `*/10 08-18 * * *` – task will start every 10 minutes from 08:00 to 18:50 every day;
+* `/home/ubdm/linux/process_video.sh` – path to the script, which will be executed;
+* `http://<path to video file>/<file name>.mp4` – first option (URL address to the video file);
+* second option (*video encoder name*) is **absent**, so *FFmpeg* will be used by default;
+* `> /dev/null 2>&1` – disables E-mail notifications about task status.
+
 ### Installing on Windows OS
