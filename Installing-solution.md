@@ -1,17 +1,24 @@
-**Installing the solution**  
+This solution consists of two parts: for [Linux OS](#installing-on-linux-os) and for Windows OS.
 
-**Installing on Linux OS**  
+### Installing on Linux OS
 Linux part of the solution is responsible for downloading and converting video file to thumbnails.  
+Updating packages
+Installing wget
+Installing video processing software
+Installing git
+Fetching sources
+Manual script executing
+Setting up crontab
 
-**Updating packages**  
+#### Updating packages
 For fetching info about last packages versions use command ```sudo apt-get update```.  
 After that you'll need to run ```sudo apt-get upgrade -y command``` for updating already installed packages.  
 
-**Installing wget**  
+#### Installing wget
 For video files downloading we need *wget* software package.  
 To install it we must execute next command: ```sudo apt-get install wget -y```.  
 
-**Installing video processing software**  
+#### Installing video processing software
 You can choose which software do you want to use (at this time *FFmpeg* and *Libav* are supported).  
 
 For installing *FFmpeg* (if package is available for your system), you must run ```sudo apt-get install ffmpeg -y```.  
@@ -23,10 +30,25 @@ For this you will need after project sources fetching replace ```ffmpeg``` binar
 For installing *Libav* (if package is available for your system), you must run ```sudo apt-get install libav-tools -y```.  
 If *Libav* package is not available, you must build it from *sources* by yourself.  
 
-**Installing git**  
+#### Installing git
 For fetching project sources we need *git* to be installed.  
 It can be done by using command ```sudo apt-get install git -y```.  
 
-**Fetching sources**  
+#### Fetching sources
 Now project files can be downloaded via *git* using command:  
 ```sudo git clone https://github.com/STwilight/UBD-Timelapse /home/ubdm```.  
+
+#### Manual script executing
+To run the script we need to pass several options for it.  
+Script accepts two options:  
+1. **URL address of videostream/file** (which must begins with *http://* or *https://* and end with *.mp4* file extension);
+1. **Video encoder name** (*ffmpeg* or *avconv*). Note, that **this option** is **optional**.  
+If it's not specified, *FFmpeg* encoder will be used by default.  
+
+So **full launch string** can be look like this (fetching file using *http* link, *avconv* encoder will be used):  
+```sudo /home/ubdm/linux/process_video.sh http://<path to video file>/<file name>.mp4 avconv```.  
+
+**Short version of this string** can be like (fetching file using *https* link, *ffmpeg* encoder using by default):  
+```sudo /home/ubdm/linux/process_video.sh https://<path to video file>/<file name>.mp4```.  
+
+#### Setting up crontab
