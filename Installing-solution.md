@@ -25,7 +25,7 @@ For installing *FFmpeg* (if package is available for your system), you must run 
 If *FFmpeg* package is not available, you must build it from *sources* by yourself or use *static builds* (see instructions below).  
 
 If it's suitable for you, then you can use static build of *FFmpeg* for your hardware architecture instead of installing package from repository.  
-For this you will need after project sources fetching replace ```ffmpeg``` binary file (*release 3.3.3* for *armel 32 bit architecture* provided by default) in ```linux/tools``` folder with appropriate file and mark it as executable, using ```sudo chmod +x /home/ubdm/linux/tools/ffmpeg``` command.  
+For this you will need after project sources fetching replace `ffmpeg` binary file (*release 3.3.3* for *armel 32 bit architecture* provided by default) in `linux/tools` folder with appropriate file and mark it as executable, using ```sudo chmod +x /home/ubdm/linux/tools/ffmpeg``` command.  
 
 For installing *Libav* (if package is available for your system), you must run ```sudo apt-get install libav-tools -y```.  
 If *Libav* package is not available, you must build it from *sources* by yourself.  
@@ -41,8 +41,8 @@ Now project files can be downloaded via *git* using command:
 #### Manual script executing
 To run the script we need to pass several options for it.  
 Script accepts two options:  
-1. **URL address of videostream/file** (which must begins with *http://* or *https://* and end with *.mp4* file extension);
-1. **Video encoder name** (*ffmpeg* or *avconv*). Note, that **this option** is **optional**.  
+1. **URL address of videostream/file** (which must begins with `http://` or `https://` and end with `.mp4` file extension);
+1. **Video encoder name** (`ffmpeg` or `avconv`). Note, that **this option** is **optional**.  
 If it's not specified, *FFmpeg* encoder will be used by default.  
 
 So **full launch string** can be look like this (fetching file using *http* link, *avconv* encoder will be used):  
