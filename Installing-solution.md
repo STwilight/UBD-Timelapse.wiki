@@ -1,15 +1,15 @@
-This solution consists of two parts: for [Linux OS](#installing-on-linux-os) and for Windows OS.
+**This solution consists of two parts**: for [Linux OS](#installing-on-linux-os) and for [Windows OS](#installing-on-windows-os).
 
 ### Installing on Linux OS
 Linux part of the solution is responsible for downloading and converting video file to thumbnails.  
-Updating packages
-Installing wget
-Installing video processing software
-Installing cron
-Installing git
-Fetching sources
-Manual script executing
-Setting up cron scheduler
+* [Updating packages](#updating-packages)
+* [Installing wget](#installing-wget)
+* [Installing video processing software](#installing-video-processing-software)
+* [Installing cron](#installing-cron)
+* [Installing git](#installing-git)
+* [Fetching sources](#fetching-sources)
+* [Manual script executing](#manual-script-executing)
+* [Setting up cron scheduler](#setting-up-cron-scheduler)
 
 #### Updating packages
 For fetching info about last packages versions use command ```sudo apt-get update```.  
@@ -71,3 +71,5 @@ Script will create several directories near itself:
 Cron tasks can be set as for *current user*, as for *root user* or *any other*, which you will choose.  
 Please note, that there listed only common commands for basic understanding.  
 For more information please refer to crontab manual (by using ```man crontab``` command).  
+
+### Installing on Windows OS
