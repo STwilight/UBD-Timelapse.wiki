@@ -56,6 +56,17 @@ So **full launch string** can be look like this (fetching file using *http* link
 **Short version of this string** can be like (fetching file using *https* link, *ffmpeg* encoder using by default):  
 ```sudo /home/ubdm/linux/process_video.sh https://<path to video file>/<file name>.mp4```.  
 
+Script will create several directories near itself:
+* `log` – directory containing log files named like `YYYY-MM-DD_proc-video.log`, where:
+  * **YYYY** – year, when script was launched, *4 digits*;
+  * **MM** – month (*01 .. 12*), when script was launched, *2 digits*;
+  * **DD** – day (*01 .. 31*), when script was launched, *2 digits*.
+* `scr` – directory with subdirectories, named like `YYYY-MM-DD`, which contains thumbnail files with naming pattern `YYYY-MM-DD_HH.NN_SS.jpg`, where:
+  * **HH** – hour (*00 .. 23*), when video file was fetched, *2 digits*;
+  * **NN** – minute (*00 .. 59*), when video file was fetched, *2 digits*;
+  * **SS** – seconds (*05, 15 .. 55* by default) of video file content, *2 digits*.
+* `tmp` – directory for temporary files, which will be deleted after processing (here is stored received video file) with naming pattern `YYYY-MM-DD_HH.NN.mp4`.
+
 #### Setting up cron scheduler
 Cron tasks can be set as for *current user*, as for *root user* or *any other*, which you will choose.  
 Please note, that there listed only common commands for basic understanding.  
