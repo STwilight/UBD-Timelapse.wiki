@@ -1,4 +1,3 @@
-# System requirements
 For use this solution you will need:
 * **Linux OS with bash shell**:
   * [Wget software package](https://www.gnu.org/software/wget/) for file downloading;
