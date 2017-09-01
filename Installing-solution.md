@@ -1,4 +1,4 @@
-**This solution consists of two parts**: for [Linux OS](#installing-on-linux-os) and for [Windows OS](#installing-on-windows-os).
+**This solution consists of two parts:** for [Linux OS](#installing-on-linux-os) and for [Windows OS](#installing-on-windows-os).
 
 ### Installing on Linux OS
 Linux part of the solution is responsible for downloading and converting video file to thumbnails.  
