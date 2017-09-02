@@ -55,3 +55,45 @@ If we want to remove whole crontab file (**double check that you know what you'r
 * `> /dev/null 2>&1` – disables E-mail notifications about task status.
 
 ### Running on Windows OS
+Windows part of the solution is responsible for downloading and/or creating of thumbnails list and converting them to timelapse video file.  
+* [Manual script running](#manual-script-running)
+
+#### Manual script running
+To run the script we need to pass several options for it.  
+Script accepts up to nine options (some of them are optional):  
+1. **Start date** with which we want to start including thumbnails (in format `YYYY-MM-DD`, **required**):
+   * **YYYY** – year, when thumbnails was created, *4 digits*;
+   * **MM** – month (*01 .. 12*), when thumbnails was created, *2 digits*;
+   * **DD** – day (*01 .. 31*), when thumbnails was created, *2 digits*.
+1. **End date** till which we want to include thumbnails (in format `YYYY-MM-DD`, **required**);
+1. **Source folder** from which script will grab thumbnails (**required**). Can be of two types:
+   * *networking folder* (starting with `\\`);
+   * *local folder* (starting with drive letter, like `C:\`).
+1. **Username** for networking folders mounting (**required** even if source folder is local folder);
+1. **Copy flag** that determinates files copying to the `tmp` folder (*optional*). Can accept two values:
+   * *1* – files will be copied to the temporary folder;
+   * *0* – files will be read directly (set by default).
+1. **Frames per second value** of the timelapse video file (*optional*, *30* fps set by default);
+1. **Duration in seconds** of the timelapse video file (*optional*, *60* seconds set by default);
+1. **Output video resolution** (*optional*, *1920x1080* px set by default (native), half-size (960x540 px) or custom resolution is also acceptable);
+1. **Output video quality** (*optional*, *23* is fine and set by default; numbers from 0 to 51 is also acceptable: larger number mean poorer quality).
+
+**Please note**, that script can't launch properly, if one of **required** options are omitted.  
+**Also**, for correct script launching please **avoid omitting of previosly going options** before option, that you want to set (even if them are *optional*).
+
+So **full launch string** can be look like this (fetching file using *http* link, *avconv* encoder will be used):  
+```sudo /home/ubdm/linux/process_video.sh http://<path to video file>/<file name>.mp4 avconv```.  
+
+**Short version of this string** can be like (reading thumbnails for period from 1 of January, 2017 to 28 os February, 2017 from local folder `D:\archive` directly, default values for *optional* options and **required** option `Username` is additionally set):  
+```C:\ubdm\windows\process_thumbs.bat 2017-01-01 2017-02-28 D:\archive User```.  
+
+Script will create several directories near itself:
+* `log` – directory containing log files named like `YYYY-MM-DD_proc-video.log`, where:
+  * **YYYY** – year, when script was launched, *4 digits*;
+  * **MM** – month (*01 .. 12*), when script was launched, *2 digits*;
+  * **DD** – day (*01 .. 31*), when script was launched, *2 digits*.
+* `scr` – directory with subdirectories, named like `YYYY-MM-DD`, which contains thumbnail files with naming pattern `YYYY-MM-DD_HH.NN_SS.jpg`, where:
+  * **HH** – hour (*00 .. 23*), when video file was fetched, *2 digits*;
+  * **NN** – minute (*00 .. 59*), when video file was fetched, *2 digits*;
+  * **SS** – seconds (*05, 15 .. 55* by default) of video file content, *2 digits*.
+* `tmp` – directory for temporary files, which will be deleted after processing (here is stored received video file) with naming pattern `YYYY-MM-DD_HH.NN.mp4`.
