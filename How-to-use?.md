@@ -81,10 +81,10 @@ Script accepts up to nine options (some of them are optional):
 **Please note**, that script can't launch properly, if one of **required** options are omitted.  
 **Also**, for correct script launching please **avoid omitting of previosly going options** before option, that you want to set (even if them are *optional*).
 
-So **full launch string** can be look like this (fetching file using *http* link, *avconv* encoder will be used):  
-```sudo /home/ubdm/linux/process_video.sh http://<path to video file>/<file name>.mp4 avconv```.  
+So **full launch string** can be look like this (reading thumbnails for period from 1 of March, 2017 to 8 of March, 2017 from network folder `\\Server\files\archive` with copying them to temporary folder, username is `User`, FPS is set to `24`, video length is `120` seconds (2 minutes), video resolution is set to `960x540` pixels, video quality is `18`):  
+```C:\ubdm\windows\process_thumbs.bat 2017-03-01 2017-03-08 \\Server\files\archive User 1 24 120 960x540 18```. 
 
-**Short version of this string** can be like (reading thumbnails for period from 1 of January, 2017 to 28 os February, 2017 from local folder `D:\archive` directly, default values for *optional* options and **required** option `Username` is additionally set):  
+**Short version of this string** can be like (reading thumbnails for period from 1 of January, 2017 to 28 of February, 2017 from local folder `D:\archive` directly, default values for *optional* options and **required** option `Username` is additionally set to `User`):  
 ```C:\ubdm\windows\process_thumbs.bat 2017-01-01 2017-02-28 D:\archive User```.  
 
 Script will create several directories near itself:
