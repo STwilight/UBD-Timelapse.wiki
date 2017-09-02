@@ -34,7 +34,7 @@ Cron tasks can be set as for *current user*, as for *root user* or *any other*, 
 Please note, that there listed only common commands for basic understanding.  
 For more information please refer to crontab manual (by using ```man crontab``` command).  
 
-**Please note**, if you need to add sheduled tasks for *root* user (executing script as *super user*), you must add `sudo` before each command, listed there.  
+**Please note**, if we need to add sheduled tasks for *root* user (executing script as *super user*), we must add `sudo` before each command, listed there.  
 
 For adding task to crontab we must execute following command: `crontab -e`.  
 After that we will got into crontab document. Go to the end and add script launch line in format like this:  
