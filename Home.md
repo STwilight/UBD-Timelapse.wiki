@@ -1,4 +1,4 @@
-Welcome to the [**UBD-Timelapse**](https://github.com/STwilight/UBD-Timelapse) script based solution [_Wiki_](https://github.com/STwilight/UBD-Timelapse/wiki)!
+Welcome to the [**UBD-Timelapse**](https://github.com/STwilight/UBD-Timelapse) script based solution **Wiki**!
 
 **Looking for system requirements?** [Check it out there.](https://github.com/STwilight/UBD-Timelapse/wiki/System-requirements)  
 **Want to install it?** [Great, let's do this!](https://github.com/STwilight/UBD-Timelapse/wiki/How-to-install%3F)  
