@@ -1,3 +1,10 @@
+**This solution consists of two parts:** for [Linux OS](#running-on-linux-os) and for [Windows OS](#running-on-windows-os).
+
+### Running on Linux OS
+Linux part of the solution is responsible for downloading and converting video file to thumbnails.  
+* [Manual script executing](#manual-script-executing)
+* [Setting up cron scheduler](#setting-up-cron-scheduler)
+
 #### Manual script executing
 To run the script we need to pass several options for it.  
 Script accepts two options:  
@@ -47,3 +54,5 @@ If we want to remove whole crontab file (**double check that you know what you'r
 * `http://<path to video file>/<file name>.mp4` – first option (URL address to the video file);
 * second option (*video encoder name*) is **absent**, so *FFmpeg* will be used by default;
 * `> /dev/null 2>&1` – disables E-mail notifications about task status.
+
+### Running on Windows OS
