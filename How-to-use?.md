@@ -87,13 +87,8 @@ So **full launch string** can be look like this (reading thumbnails for period f
 **Short version of this string** can be like (reading thumbnails for period from 1 of January, 2017 to 28 of February, 2017 from local folder `D:\archive` directly, default values for *optional* options and **required** option `Username` is additionally set to `User`):  
 ```C:\ubdm\windows\process_thumbs.bat 2017-01-01 2017-02-28 D:\archive User```.  
 
-Script will create several directories near itself:
-* `log` – directory containing log files named like `YYYY-MM-DD_proc-video.log`, where:
-  * **YYYY** – year, when script was launched, *4 digits*;
-  * **MM** – month (*01 .. 12*), when script was launched, *2 digits*;
-  * **DD** – day (*01 .. 31*), when script was launched, *2 digits*.
-* `scr` – directory with subdirectories, named like `YYYY-MM-DD`, which contains thumbnail files with naming pattern `YYYY-MM-DD_HH.NN_SS.jpg`, where:
-  * **HH** – hour (*00 .. 23*), when video file was fetched, *2 digits*;
-  * **NN** – minute (*00 .. 59*), when video file was fetched, *2 digits*;
-  * **SS** – seconds (*05, 15 .. 55* by default) of video file content, *2 digits*.
-* `tmp` – directory for temporary files, which will be deleted after processing (here is stored received video file) with naming pattern `YYYY-MM-DD_HH.NN.mp4`.
+Script will create several folders near itself:
+* `tmp` – folder for temporary files, which will be deleted after processing (here is stored grabbed thumbnails with naming pattern `NNNNNN.jpg` (where **NNNNNN** are numbers from *000000* to *999999*) and filelist `src_files.list` with thumbnail files names for the processing;
+* `video` – folder containing converted timelapse video files named like `YYYY-MM-DD_YYYY-MM-DD_XXXXXXXX.mp4`, where:
+  * **YYYY-MM-DD** – `Start date` and `End date` respectively, *8 digits*;
+  * **XXXXXXXX** – unique CRC32 hash of the video file, *8 alphanumerical symbols*.
