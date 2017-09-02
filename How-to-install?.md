@@ -1,15 +1,13 @@
 **This solution consists of two parts:** for [Linux OS](#installing-on-linux-os) and for [Windows OS](#installing-on-windows-os).
 
 ### Installing on Linux OS
-Linux part of the solution is responsible for downloading and converting video file to thumbnails.  
+For complete installation of the Linux part of the solution you will need to pass thru next steps:  
 * [Updating packages](#updating-packages)
 * [Installing wget](#installing-wget)
 * [Installing video processing software](#installing-video-processing-software)
 * [Installing cron](#installing-cron)
 * [Installing git](#installing-git)
 * [Fetching sources](#fetching-sources)
-* [Manual script executing](#manual-script-executing)
-* [Setting up cron scheduler](#setting-up-cron-scheduler)
 
 #### Updating packages
 For fetching info about last packages versions use command ```sudo apt-get update```.  
