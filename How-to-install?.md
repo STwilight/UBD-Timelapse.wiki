@@ -43,10 +43,10 @@ Now project files can be downloaded via *git* using command:
 
 ### Installing on Windows OS
 For full installation of the Windows part of the solution we will need to pass thru only two simple steps: 
-* [Fetching code](#fetching-code)
+* [Fetching archive](#fetching-archive)
 * [Updating software](#updating-software)
 
-#### Fetching code
+#### Fetching archive
 On the Windows OS the simpliest way for the most users will be to grab project files in format of *.zip* archive.  
 For it we will download sources from next [link](https://github.com/STwilight/UBD-Timelapse/archive/master.zip), save the archive file and extract its content to the suitable place.  
 After that we must rename `UBD-Timelapse-master` folder to `ubdm`.  
