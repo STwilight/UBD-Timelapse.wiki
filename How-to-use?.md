@@ -38,10 +38,9 @@ For more information please refer to crontab manual (by using ```man crontab``` 
 
 For adding task to crontab we must execute following command: `crontab -e`.  
 After that we will got into crontab document. Go to the end and add script launch line in format like this:  
-```
-MAILTO=""
-*/10 08-18 * * * /home/ubdm/linux/process_video.sh http://<path to video file>/<file name>.mp4 > /dev/null 2>&1
-```
+> MAILTO=""  
+> */10 08-18 * * * /home/ubdm/linux/process_video.sh http://<path to video file>/<file name>.mp4 > /dev/null 2>&1
+
 After that save file by hitting key combination `Ctrl+X`, confirm this action by entering `y` letter and hitting `Enter` key.  
 Now we can view our crontab file by `crontab -l` command.  
 If we need to disable this task, we need to comment task line by adding before it *octothorpe* symbol (`#`).  
