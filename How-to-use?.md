@@ -8,7 +8,7 @@ Linux part of the solution is responsible for downloading and converting video f
 #### Manual script executing
 To run the script we need to pass several options for it.  
 Script accepts two options:  
-1. **URL address of videostream/file** (which must begins with `http://` or `https://` and end with `.mp4` file extension);
+1. **URL address of videostream/file** (which must begins with `http://` or `https://` and ends with `.mp4` file extension);
 1. **Video encoder name** (`ffmpeg` or `avconv`). Note, that **this option** is **optional**.  
 If it's not specified, *FFmpeg* encoder will be used by default.  
 
