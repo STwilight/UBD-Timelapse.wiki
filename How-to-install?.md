@@ -30,7 +30,7 @@ For installing *Libav* (if package is available for our system), we must run ```
 If *Libav* package is not available, we must build it from *sources* by ourselves.  
 
 #### Installing cron
-For scheduling tasks we can need in cron tool.  
+For scheduling tasks we can need cron tool.  
 To install it simply run command ```sudo apt-get install cron -y```.  
 
 #### Installing git
