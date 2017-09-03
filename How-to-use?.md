@@ -88,7 +88,7 @@ So **full launch string** can be look like this (reading thumbnails for period f
 ```C:\ubdm\windows\process_thumbs.bat 2017-01-01 2017-02-28 D:\archive User```.  
 
 Script will create several folders near itself:
-* `tmp` – folder for temporary files, which will be deleted after processing (here is stored grabbed thumbnails with naming pattern `NNNNNN.jpg` (where **NNNNNN** are numbers from *000000* to *999999*) and filelist `src_files.list` with thumbnail files names for the processing;
+* `tmp` – folder for temporary files, which will be deleted after processing (here is stored grabbed thumbnails with naming pattern `NNNNNN.jpg` (where **NNNNNN** are numbers from *000000* to *999999*) and filelist `src_files.list` with thumbnail file names for the processing;
 * `video` – folder containing converted timelapse video files named like `YYYY-MM-DD_YYYY-MM-DD_XXXXXXXX.mp4`, where:
   * **YYYY-MM-DD** – `Start date` and `End date` respectively, *8 digits*;
-  * **XXXXXXXX** – unique CRC32 hash of the video file, *8 alphanumerical symbols*.
+  * **XXXXXXXX** – unique CRC32 hash of the video file, *8 alphanumeric symbols*.
