@@ -1,7 +1,7 @@
 **This solution consists of two parts:** for [Linux OS](#running-on-linux-os) and for [Windows OS](#running-on-windows-os).
 
 ### Running on Linux OS
-Linux part of the solution is responsible for downloading and converting video file to thumbnails.  
+Linux part of the solution is responsible for downloading and converting video files to thumbnails.  
 * [Manual script executing](#manual-script-executing)
 * [Setting up cron scheduler](#setting-up-cron-scheduler)
 
