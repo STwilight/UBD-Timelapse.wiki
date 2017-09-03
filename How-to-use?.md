@@ -55,7 +55,7 @@ If we want to remove whole crontab file (**double check that you know what you'r
 * `> /dev/null 2>&1` – disables E-mail notifications about task status.
 
 ### Running on Windows OS
-Windows part of the solution is responsible for downloading and/or creating of thumbnails list and converting them to timelapse video file.  
+Windows part of the solution is responsible for downloading and/or creating of thumbnails list with further converting them to timelapse video file.  
 * [Manual script running](#manual-script-running)
 
 #### Manual script running
