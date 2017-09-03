@@ -18,9 +18,9 @@ For video files downloading we need *wget* software package.
 To install it we must execute next command: ```sudo apt-get install wget -y```.  
 
 #### Installing video processing software
-We can choose which software do you want to use (at this time *FFmpeg* and *Libav* are supported).  
+We can choose which software do we want to use (at this time *FFmpeg* and *Libav* are supported).  
 
-For installing *FFmpeg* (if package is available for our system), you must run ```sudo apt-get install ffmpeg -y```.  
+For installing *FFmpeg* (if package is available for our system), we must run ```sudo apt-get install ffmpeg -y```.  
 If *FFmpeg* package is not available, we must build it from *sources* by ourselves or use *static builds* (see instructions below).  
 
 If it's suitable for us, then we can use static build of *FFmpeg* for our hardware architecture instead of installing package from repository.  
